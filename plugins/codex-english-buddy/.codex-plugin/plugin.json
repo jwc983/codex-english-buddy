@@ -1,0 +1,26 @@
+{
+  "name": "codex-english-buddy",
+  "version": "0.1.0",
+  "description": "English coach for Codex that corrects prompts, refines :: requests, translates when asked, and reviews longer writing.",
+  "author": {
+    "name": "jwc983"
+  },
+  "homepage": "https://github.com/jwc983/codex-english-buddy",
+  "repository": "https://github.com/jwc983/codex-english-buddy",
+  "license": "ISC",
+  "keywords": ["english", "coaching", "grammar", "prompt-refinement", "writing"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex English Buddy",
+    "shortDescription": "Improve English naturally while working in Codex.",
+    "longDescription": "Corrects learning-worthy English errors without interrupting clean prompts, refines requests prefixed with ::, translates on request, and reviews longer writing while preserving the user's voice and technical terms.",
+    "developerName": "jwc983",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Read"],
+    "defaultPrompt": [
+      "Correct my English, then handle my request.",
+      ":: Refine this rough request into a precise prompt.",
+      "Review this text while preserving my voice."
+    ]
+  }
+}

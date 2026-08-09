@@ -1,0 +1,4 @@
+interface:
+  display_name: "English Buddy"
+  short_description: "Improve English prompts while using Codex"
+  default_prompt: "Use $english-buddy to correct my English and then handle my request."
